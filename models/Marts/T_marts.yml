@@ -1,0 +1,40 @@
+models:
+  - name: Fct_ordini
+    columns:
+      - name: ordine_id
+        tests:
+          - unique
+          - not_null
+      - name: utente_id
+        tests:
+          - not_null
+      - name: piano_id
+        tests:
+          - not_null
+
+  - name: Dim_utenti
+    columns:
+      - name: utente_id
+        tests:
+          - unique
+          - not_null
+
+  - name: Dim_piani
+    columns:
+      - name: piano_id
+        tests:
+          - unique
+          - not_null
+
+  - name: Dim_coupon
+    columns:
+      - name: coupon_id
+        tests:
+          - not_null
+
+  - name: Obt_ordini
+    columns:
+      - name: ordine_id
+        tests:
+          - unique
+          - not_null

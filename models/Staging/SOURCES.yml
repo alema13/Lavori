@@ -1,0 +1,12 @@
+sources:
+  - name: raw
+    schema: raw_pay
+    tables:
+      - name: utenti
+      - name: piani
+      - name: coupon
+      - name: metodi
+      - name: ordini
+      - name: abbonamenti
+      - name: transazioni
+      - name: rinnovi
